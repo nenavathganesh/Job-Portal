@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1787321013167",
+    "title": "Frontend Developer",
+    "company": "Tech company",
+    "salary": "90000",
+    "description": "Looking for Frontend developer",
+    "postedBy": "ujjwal",
+    "createdAt": "2026-08-21T14:03:33.167Z"
+  },
+  {
+    "id": "1787321056598",
+    "title": "Backend Developer",
+    "company": "Infosis",
+    "salary": "100000",
+    "description": "Looking for Backend Developer",
+    "postedBy": "ujjwal",
+    "createdAt": "2026-08-21T14:04:16.598Z"
+  }
+]

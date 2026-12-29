@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1785679865839",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "123"
+  },
+  {
+    "id": 1786104517850,
+    "name": "nenavath ganesh",
+    "email": "nenavathganesh4322@gmail.com",
+    "password": "kl41wfvb",
+    "mustChangePassword": false
+  },
+  {
+    "id": 1786105376220,
+    "name": "mudavath charan",
+    "email": "ganesh2007.24@kgpian.iitkgp.ac.in",
+    "password": "d808c35r",
+    "mustChangepassword": true,
+    "mustChangePassword": true
+  },
+  {
+    "id": 1786105550585,
+    "name": "ujjwal",
+    "email": "ujjwaljoshua@gmail.com",
+    "password": "ujjwal123",
+    "role": "recruiter"
+  },
+  {
+    "id": 1786112124233,
+    "name": "Kethavath Arun ",
+    "email": "kethavatharun856@gmail.com",
+    "password": "uvev81fm",
+    "mustChangePassword": true
+  },
+  {
+    "id": 1786260741701,
+    "name": "ramavath laxman",
+    "email": "ramavathlaxman75699@gmail.com",
+    "password": "lucky@123"
+  },
+  {
+    "id": 1787470892867,
+    "name": "Nenavath Abhi Ram",
+    "email": "nenavathabhiramnaik123@gmail.com",
+    "password": "abhi2007"
+  },
+  {
+    "id": 1787550510581,
+    "name": "Sathyam",
+    "email": "satyansing945543@gmail.com",
+    "password": "amanahmed"
+  }
+]
